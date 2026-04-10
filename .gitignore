@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Environment
+.env
+*.env
+
+# Spark
+spark-warehouse/
+derby.log
+metastore_db/
+
+# Data outputs (generated — don't version)
+data/reports/*.md
+data/reports/*.json
+data/mock/*.parquet
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/settings.json
+.idea/
