@@ -13,9 +13,9 @@ Track what is done, in progress, and reproductioning. Update this file as work i
 | GitHub repo created | Vedant | ✅ |
 | Directory structure scaffolded | Vedant | ✅ |
 | `.gitignore` configured | Vedant | ✅ |
-| `.env.example` committed | Vedant | ⬜ |
-| `shared/config.py` implemented | Vedant | ⬜ |
-| `shared/db.py` implemented | Vedant | ⬜ |
+| `.env.example` committed | Vedant | ✅ |
+| `shared/config.py` implemented | Vedant | ✅ |
+| `shared/db.py` implemented | Vedant | ✅ |
 | Branch protection rules (production + dev) | Vedant | ✅ |
 | Git workflow documented (`CLAUDE.md`, `GIT_SETUP_GUIDE.md`) | Vedant | ✅ |
 | Collaborator added to repo | Vedant | ✅ |
