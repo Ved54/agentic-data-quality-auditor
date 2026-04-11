@@ -43,8 +43,8 @@ Track what is done, in progress, and reproductioning. Update this file as work i
 |------|------|--------|
 | CSV ingestor | `pipeline/ingestion/csv_ingestor.py` | ⬜ |
 | Spark profiler (null_pct, distinct, min/max/mean/stddev, dtype) | `pipeline/profiling/spark_profiler.py` | ⬜ |
-| SQLAlchemy `profile_stats` table schema | `pipeline/storage/models.py` | ⬜ |
-| DB writer (writes one row per column per run) | `pipeline/storage/writer.py` | ⬜ |
+| SQLAlchemy `profile_stats` table schema | `pipeline/storage/models.py` | ✅ |
+| DB writer (writes one row per column per run) | `pipeline/storage/writer.py` | ✅ |
 | Airflow DAG (4 tasks: ingest → profile → store → trigger_agent) | `pipeline/dags/audit_dag.py` | ⬜ |
 | Mock dataset (`data/mock/orders.csv`) | `data/mock/` | ⬜ |
 | `pipeline/requirements.txt` populated | Vedant | ⬜ |
@@ -64,7 +64,7 @@ Track what is done, in progress, and reproductioning. Update this file as work i
 
 | Task | Status |
 |------|--------|
-| Integration contract agreed (profile_stats schema locked) | ⬜ |
+| Integration contract agreed (profile_stats schema locked) | ✅ |
 | Full pipeline runs end-to-end: ingest → profile → store → agent → report | ⬜ |
 | Sample audit report saved to `data/reports/` | ⬜ |
 
