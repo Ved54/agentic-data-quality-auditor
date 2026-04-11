@@ -1,6 +1,6 @@
 # Project Status — Agentic Data Quality Auditor
 
-Track what is done, in progress, and remaining. Update this file as work is completed.
+Track what is done, in progress, and reproductioning. Update this file as work is completed.
 
 **Status key:** ✅ Done | 🔄 In Progress | ⬜ Not Started
 
@@ -16,7 +16,7 @@ Track what is done, in progress, and remaining. Update this file as work is comp
 | `.env.example` committed | Vedant | ⬜ |
 | `shared/config.py` implemented | Vedant | ⬜ |
 | `shared/db.py` implemented | Vedant | ⬜ |
-| Branch protection rules (main + develop) | Vedant | ✅ |
+| Branch protection rules (production + dev) | Vedant | ✅ |
 | Git workflow documented (`CLAUDE.md`, `GIT_SETUP_GUIDE.md`) | Vedant | ✅ |
 | Collaborator added to repo | Vedant | ✅ |
 
@@ -125,7 +125,7 @@ Track what is done, in progress, and remaining. Update this file as work is comp
 - [ ] All Python modules have docstrings
 - [ ] `.env.example` is up to date
 - [ ] No secrets in any committed file
-- [ ] All branches merged into develop; develop merged into main
+- [ ] All branches merged into dev; dev merged into production
 
 ### Vedant's Sign-off
 - [ ] CSV, Postgres, API ingestors working

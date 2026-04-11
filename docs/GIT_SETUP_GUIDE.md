@@ -9,8 +9,8 @@ This document defines the Git workflow, branching model, and contribution guidel
 We follow a simplified **Git Flow** model:
 
 ```
-main        → Production-ready code (stable)
-develop     → Integration branch (default)
+production        → Production-ready code (stable)
+dev     → Integration branch (default)
 vedant/*    → Feature branches (Data Engineering / DevOps)
 aditi/*     → Feature branches (AI/ML / Agent)
 docs/*      → Documentation branches
@@ -20,7 +20,7 @@ docs/*      → Documentation branches
 
 ## 🔑 Branch Responsibilities
 
-### `main`
+### `production`
 
 * Always stable and production-ready
 * Used for demos and final output
@@ -28,11 +28,11 @@ docs/*      → Documentation branches
 
 ---
 
-### `develop` (Default Branch)
+### `dev` (Default Branch)
 
-* Active development happens here via PRs
-* All feature branches merge into `develop`
-* Should remain stable and runnable
+* Active devment happens here via PRs
+* All feature branches merge into `dev`
+* Should reproduction stable and runnable
 
 ---
 
@@ -79,11 +79,11 @@ This ensures:
 
 ### 🌱 Creating a Docs Branch
 
-Always branch from `develop`:
+Always branch from `dev`:
 
 ```bash
-git checkout develop
-git pull origin develop
+git checkout dev
+git pull origin dev
 
 git checkout -b docs/<topic-name>
 ```
@@ -115,7 +115,7 @@ git push -u origin docs/<topic-name>
 
 ### 🔀 Pull Request for Docs
 
-* Base branch: `develop`
+* Base branch: `dev`
 * Compare: `docs/<topic-name>`
 
 ---
@@ -123,8 +123,8 @@ git push -u origin docs/<topic-name>
 ### 🧹 Cleanup After Merge
 
 ```bash
-git checkout develop
-git pull origin develop
+git checkout dev
+git pull origin dev
 
 git branch -d docs/<topic-name>
 git push origin --delete docs/<topic-name>
@@ -139,20 +139,20 @@ git push origin --delete docs/<topic-name>
 git clone <repo-url>
 cd agentic-data-quality-auditor
 
-# Checkout develop branch
-git checkout develop
-git pull origin develop
+# Checkout dev branch
+git checkout dev
+git pull origin dev
 ```
 
 ---
 
 ## 🌱 Creating a New Feature Branch
 
-Always branch from `develop`:
+Always branch from `dev`:
 
 ```bash
-git checkout develop
-git pull origin develop
+git checkout dev
+git pull origin dev
 
 git checkout -b vedant/feature-name
 ```
@@ -199,7 +199,7 @@ git push -u origin vedant/feature-name
 2. Click **"Compare & pull request"**
 3. Set:
 
-   * Base: `develop`
+   * Base: `dev`
    * Compare: your branch
 4. Add description
 5. Request review
@@ -208,7 +208,7 @@ git push -u origin vedant/feature-name
 
 ## ✅ PR Rules
 
-* No direct commits to `develop` or `main`
+* No direct commits to `dev` or `production`
 * At least **1 review required**
 * CI must pass (once enabled)
 * Code should be tested
@@ -218,24 +218,24 @@ git push -u origin vedant/feature-name
 ## 🔁 Merging Workflow
 
 ```
-Feature Branch → develop → main
+Feature Branch → dev → production
 ```
 
 ### Flow:
 
-1. Feature branch → PR → `develop`
-2. After stability → PR → `main`
+1. Feature branch → PR → `dev`
+2. After stability → PR → `production`
 
 ---
 
 ## 🔄 Keeping Your Branch Updated
 
 ```bash
-git checkout develop
-git pull origin develop
+git checkout dev
+git pull origin dev
 
 git checkout vedant/feature-name
-git merge develop
+git merge dev
 ```
 
 ---
@@ -243,7 +243,7 @@ git merge develop
 ## ⚠️ Important Guidelines
 
 * Never commit `.env` files
-* Always pull latest `develop`
+* Always pull latest `dev`
 * Keep branches small and focused
 * Delete branches after merging
 
@@ -263,14 +263,14 @@ git push origin --delete <branch-name>
 * Write meaningful commit messages
 * Open PRs early
 * Review each other's code
-* Keep `main` clean and demo-ready
+* Keep `production` clean and demo-ready
 
 ---
 
 ## 🎯 Summary
 
-* `main` → production
-* `develop` → integration (default)
+* `production` → production
+* `dev` → integration (default)
 * `vedant/*`, `aditi/*`, `docs/*` → scoped work
 * PR-based workflow only
 
