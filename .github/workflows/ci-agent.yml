@@ -1,0 +1,14 @@
+name: CI Agent
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+    branches: [develop, main]
+
+jobs:
+  placeholder:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Placeholder — CI not yet configured
+        run: echo "CI for agent not yet configured. Skipping."
