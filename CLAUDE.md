@@ -1,5 +1,19 @@
 # Claude Code Instructions
 
+## Project Overview
+
+**Agentic Data Quality Auditor** — Airflow + Spark pipeline that profiles datasets and stores stats in Postgres. A LangGraph agent reads those stats, classifies issues, proposes SQL fixes, and writes a Markdown audit report.
+
+- **Vedant** owns: `pipeline/`, `docker/`, `shared/`, CI for pipeline, Docker/Airflow/Spark setup
+- **Aditi** owns: `agent/`, CI for agent, Streamlit dashboard (Phase 4)
+- **Shared contract:** `profile_stats` Postgres table — Spark writes it, agent reads it. Never change the schema without both agreeing.
+
+**Current phase:** Phase 1 — MVP (all code files scaffolded but not yet implemented)
+
+See `docs/PROJECT_STATUS.md` for the full progress checklist. Update it as tasks are completed.
+
+---
+
 ## Git Workflow
 
 ### Branch Structure
